@@ -29,6 +29,14 @@ python -m pip install --upgrade pip
 python -m pip install fastapi uvicorn python-dotenv pydantic pypdf python-multipart
 ```
 
+For the optional Windows screen recorder, install its additional dependency into the same environment:
+
+```powershell
+python -m pip install imageio-ffmpeg
+```
+
+Then run `python Task18_Bonus.py --check` to verify recorder availability, or `python Task18_Bonus.py` to record the four-scene demo. Recording requires an interactive Windows desktop with GDI capture support and creates a timestamped MP4 and log. It uses the built-in fictional sample if `sample.txt` is absent.
+
 Copy the optional configuration template:
 
 ```powershell
